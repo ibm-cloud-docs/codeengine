@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-11-09"
 
 keywords: monitoring for code engine, performance metrics, monitor, metrics, requests, pods, application, attributes, jobrun, panic mode, functions, platform metrics, IBM Cloud Monitoring, project settings, standard metrics, Compute Metrics, GPU Metrics, fleet monitoring
 
@@ -299,6 +299,9 @@ You can also start the {{site.data.keyword.mon_short}} dashboard at any time by 
 
 When you use the {{site.data.keyword.mon_full_notm}} service to monitor {{site.data.keyword.codeengineshort}} workloads, delays can occur before the data is processed and available in {{site.data.keyword.mon_short}}. For example, right after you create your monitoring instance, it takes a few minutes before meaningful monitoring data is displayed. Be aware that it might take around 5 minutes for your monitoring data to show in {{site.data.keyword.mon_short}}.
 {: important}
+
+## Metrics available for {{site.data.keyword.codeengineshort}}
+{: #metrics-by-plan}
 
 ### `ibm_codeengine_application_actual_instances`
 {: #ibm_codeengine_application_actual_instances}
