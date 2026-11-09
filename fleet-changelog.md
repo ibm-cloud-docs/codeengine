@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-09"
 
 
 keywords: change log, version history, vsi image, serverless fleets
@@ -29,6 +29,20 @@ For more information about Nvidia CUDA drivers including lifecycle and compatibi
 ## Version v1.0
 {: #fleets-worker-changelog-contents-v1_0}
 
+
+
+### Worker image `v1.0.397`, released 09 November 2026
+{: #fleets-worker-boms-v1_0_397}
+
+The following table shows the components included in the {{site.data.keyword.codeengineshort}} fleet worker image v1.0.397.
+{: shortdesc}
+
+| Component | Version | Description |
+| ---- | ---- | ---- |
+| UBUNTU_24_04 | Kernel: 6.8.0-1067 <br/> podman: 4.9.3 <br/> s3fs: 1.93 | Resolves the following CVEs: <br/> [CVE-2026-103111](https://nvd.nist.gov/vuln/detail/cve-2026-103111){: external}, [CVE-2026-106454](https://nvd.nist.gov/vuln/detail/cve-2026-106454){: external}, [CVE-2026-109518](https://nvd.nist.gov/vuln/detail/cve-2026-109518){: external}, [CVE-2026-110602](https://nvd.nist.gov/vuln/detail/cve-2026-110602){: external}, [CVE-2026-19630](https://nvd.nist.gov/vuln/detail/cve-2026-19630){: external}, [CVE-2026-86145](https://nvd.nist.gov/vuln/detail/cve-2026-86145){: external}, [CVE-2026-89156](https://nvd.nist.gov/vuln/detail/cve-2026-89156){: external}, [CVE-2026-89157](https://nvd.nist.gov/vuln/detail/cve-2026-89157){: external}, [CVE-2026-89158](https://nvd.nist.gov/vuln/detail/cve-2026-89158){: external}, [CVE-2026-89160](https://nvd.nist.gov/vuln/detail/cve-2026-89160){: external}, [CVE-2026-89161](https://nvd.nist.gov/vuln/detail/cve-2026-89161){: external}, [CVE-2026-94300](https://nvd.nist.gov/vuln/detail/cve-2026-94300){: external}, [CVE-2026-96888](https://nvd.nist.gov/vuln/detail/cve-2026-96888){: external}, [CVE-2026-97313](https://nvd.nist.gov/vuln/detail/cve-2026-97313){: external} |
+| Nvidia CUDA | Driver: 580.196.07 <br/> Toolkit: 12.6.3 <br/> NVIDIA Fabric Manager: 580.196.07 | |
+{: caption="Worker image v1.0.397" caption-side="bottom"}
+{: #fleets-worker-boms-v1_0_397-component-table}
 
 
 ### Worker image `v1.0.393`, released 03 November 2026
