@@ -47,9 +47,6 @@ You can adapt the dashboards by creating a copy of a dashboard template and by e
 You can configure Monitoring Settings for your project to control the flow of metrics. By enabling or disabling specific metrics at the project level, you can manage which performance metrics are collected and forwarded to your monitoring service instance.
 {: shortdesc}
 
-The rollout plan for these capabilities includes a pre-configuration phase. During this phase, settings are visible and editable but not yet active. For details, see [Upcoming changes to IBM Cloud Code Engine monitoring capabilities](https://cloud.ibm.com/notifications?selected=1790885511618){: external}.
-{: attention}
-
 ### Metric Selection
 {: #project-settings-observability-metric-selection}
 
