@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-11-10"
 
 keywords: getting support for code engine, help for code engine, support for code engine, errors in code engine, slack for code engine, getting support
 
@@ -18,7 +18,7 @@ subcollection: codeengine
 If you have problems or questions about {{site.data.keyword.codeengineshort}}, you can get help by joining the {{site.data.keyword.codeengineshort}} community in Slack, asking questions through a forum, or opening an {{site.data.keyword.cloud_notm}} support case.
 {: shortdesc}
 
-* Troubleshoot with [{{site.data.keyword.paver_full}}](http://cloud.paver.ibm.com){: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.
+* Troubleshoot with [{{site.data.keyword.paver_full}}](http://paver.cloud.ibm.com){: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.
 * Review the [FAQs](/docs/codeengine?topic=codeengine-faqs) in the product documentation.
 * Review the [troubleshooting documentation](/docs/codeengine?topic=codeengine-troubleshooting_over) to troubleshoot and resolve common issues.
 * Review forums such as Stack Overflow to see whether other users ran into the same issue. If you have technical questions, [post your question on Stack Overflow](https://stackoverflow.com/questions/tagged/ibm-cloud-code-engine){: external} and tag your question with `ibm-cloud-code-engine`.
