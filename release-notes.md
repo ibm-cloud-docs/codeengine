@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-10"
 
 keywords: release notes for code engine, updates in code engine, what's new in code engine, document changes in code engine, updates, release notes
 
@@ -19,6 +19,16 @@ content-type: release-note
 
 Use the release notes to learn about the latest changes to {{site.data.keyword.codeenginefull}} that are grouped by month.
 {: shortdesc}
+
+## November 2026
+{: #codeengine-november26}
+
+### 09 November 2026
+{: #codeengine-nov0926}
+{: release-note}
+
+Added support for functions runtime Python 3.15
+:   See [Function runtimes](/docs/codeengine?topic=codeengine-fun-runtime).
 
 ## October 2026
 {: #codeengine-october26}
