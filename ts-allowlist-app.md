@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2023
-lastupdated: "2023-11-03"
+  years: 2023, 2026
+lastupdated: "2026-11-27"
 
 keywords: troubleshooting for code engine apps, allowlist, tips for apps and allowlists, proxy service, allowlist applications
 
@@ -29,7 +29,4 @@ When you deploy your {{site.data.keyword.codeengineshort}} app, job, or function
 Consider instead to send requests to a third-party proxy service. Proxy services provide static IP addresses that you can add to your allowlist. When you purchase a proxy service, you receive credentials for the proxy. Configure your workload to send all requests to the proxy by using the proxy credentials. The proxy service uses a unique, static IP address as the sender address when it forwards all requests to the target service. Because these IP addresses are static, they are stable to use in an allowlist.
 {: tsResolve}
 
-If this scenario does not work for you and you want to accept the risks previously stated, you can list all egress IP addresses, both public and private that are used by {{site.data.keyword.codeengineshort}} workloads in a specific project with the {{site.data.keyword.codeengineshort}} API. For more information, see [List egress IP addresses](https://cloud.ibm.com/apidocs/codeengine/v2#get-project-egress-ips){: external}.
-
-
-
+If this scenario does not work for you and you want to accept the risks previously stated, you can list all egress IP addresses, both public and private that are used by {{site.data.keyword.codeengineshort}} workloads in a specific project with the {{site.data.keyword.codeengineshort}} API. For more information, see [List egress IP addresses](/docs/apis/codeengine/v2#get-project-egress-ips){: external}.

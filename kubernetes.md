@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-07-08"
+lastupdated: "2026-11-27"
 
 keywords: command-line interface, kubernetes and code engine cli, knative and code engine cli, kubectl and code engine cli, kubernetes, knative
 
@@ -169,7 +169,7 @@ To use the REST API to discover the GUID of your {{site.data.keyword.codeengines
 
 Before you begin, you must have the `access_token` from the previous step.
 
-1. Use the following {{site.data.keyword.cloud_notm}} catalog API method: [Returns parent catalog entries](https://cloud.ibm.com/apidocs/resource-catalog/global-catalog#list-catalog-entries){: external}.
+1. Use the following {{site.data.keyword.cloud_notm}} catalog API method: [Returns parent catalog entries](/docs/apis/resource-catalog/global-catalog#list-catalog-entries){: external}.
 
     Example output
 
@@ -182,7 +182,7 @@ Before you begin, you must have the `access_token` from the previous step.
 
     Identify the unique resource ID in the resources list. The field name is `ID` and the JSON path is `resources[].id`.
 
-2. Query the {{site.data.keyword.cloud_notm}} Resource controller with the {{site.data.keyword.cloud_notm}} Resource controller API method [Get a list of all resource instances](https://cloud.ibm.com/apidocs/resource-controller/resource-controller#list-resource-instances){: external}. You must have the {{site.data.keyword.codeengineshort}} project name, the region that your project resides, and the unique resource ID of {{site.data.keyword.codeengineshort}} in the global catalog. Use the name of your {{site.data.keyword.codeengineshort}} project as the query parameter.
+2. Query the {{site.data.keyword.cloud_notm}} Resource controller with the {{site.data.keyword.cloud_notm}} Resource controller API method [Get a list of all resource instances](/docs/apis/resource-controller/resource-controller#list-resource-instances){: external}. You must have the {{site.data.keyword.codeengineshort}} project name, the region that your project resides, and the unique resource ID of {{site.data.keyword.codeengineshort}} in the global catalog. Use the name of your {{site.data.keyword.codeengineshort}} project as the query parameter.
 
     Example output
 
@@ -204,7 +204,7 @@ Before you begin, you must have the following information.
 - The `guid` of your {{site.data.keyword.codeengineshort}} project.
 - The region in which your {{site.data.keyword.codeengineshort}} project is located.
 
-Use the [`get kubeconfig for the specified project`](https://cloud.ibm.com/apidocs/codeengine/v1#get-kubeconfig){: external} {{site.data.keyword.codeengineshort}} API method to get the Kubernetes configuration.
+Use the [`get kubeconfig for the specified project`](/docs/apis/codeengine/v1#get-kubeconfig){: external} {{site.data.keyword.codeengineshort}} API method to get the Kubernetes configuration.
 
 Example output
 
@@ -245,7 +245,7 @@ Now you are ready to use **`kubectl`** commands with your project.
 
 For more information about using {{site.data.keyword.codeengineshort}} APIs, Kubernetes API, and `kubectl`, see the following topics,
 
-- [{{site.data.keyword.codeengineshort}} API](https://cloud.ibm.com/apidocs/codeengine){: external}
+- [{{site.data.keyword.codeengineshort}} API](/docs/apis/codeengine){: external}
 - [Kubernetes REST API](https://kubernetes.io/docs/reference/using-api){: external}
 - [Kubernetes API concepts](https://kubernetes.io/docs/reference/using-api/api-concepts/){: external}
 - [API client libraries](https://kubernetes.io/docs/reference/#api-client-libraries){: external}

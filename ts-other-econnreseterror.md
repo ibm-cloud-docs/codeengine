@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2023
-lastupdated: "2023-10-17"
+  years: 2023, 2026
+lastupdated: "2026-11-27"
 
 keywords: troubleshooting for code engine, troubleshooting network errors in code engine, tips for network errors with code engine, debugging network errors with code engine, connection errors, networking errors and code engine
 
@@ -29,7 +29,7 @@ An `ECONNRESET` error can occur if keepalive settings in your HTTP client are no
 You can resolve this issue by configuring keepalive settings in the client.
 {: tsResolve}
 
-For example, if you are using Node.js, you can use the [`agentkeepalive`](https://www.npmjs.com/package/agentkeepalive){: external} module. Configure your HTTP client to use this module and then configure the keepalive settings. 
+For example, if you are using Node.js, you can use the [`agentkeepalive`](https://github.com/node-modules/agentkeepalive){: external} module. Configure your HTTP client to use this module and then configure the keepalive settings. 
 
 For example, the following code snippet illustrates one way that you can configure keepalive settings in your HTTP client.
 
@@ -50,9 +50,3 @@ const keepaliveAgent = new HttpsAgent({
 {: pre}
 
 For more information, see [example for keepalive settings](https://github.com/node-modules/agentkeepalive#support-https){: external}.
-
-
-
-
-
-

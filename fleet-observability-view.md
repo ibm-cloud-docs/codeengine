@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-10-20"
+lastupdated: "2026-11-27"
 
 keywords: fleets observability, viewing logs for fleets, viewing, viewing logs, monitoring for fleets, monitoring data
 
@@ -71,7 +71,7 @@ You can save this logging view and filter settings for other workloads.
 
 Follow the steps to view your fleet monitoring data.
 
-Before you begin, ensure you [set up monitoring for fleets](/docs/codeengine?topic=codeengine-fleet-observability#monitor-setup) and [enabled monitoring in your project settings](/docs/codeengine?topic=codeengine-fleet-observability#monitor-project-settings).
+Before you begin, ensure you [set up monitoring for fleets](/docs/codeengine?topic=codeengine-fleet-observability#fleet-monitor) and [enabled monitoring in your project settings](/docs/codeengine?topic=codeengine-fleet-observability#monitor-project-settings).
 {: note}
 
 1. Navigate to the [Monitoring instances page](https://cloud.ibm.com/observability/monitoring){: external} in the console.

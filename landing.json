@@ -47,7 +47,7 @@
     }
   ],
   "section_devtools": {
-    "api": "/apidocs/codeengine/v2",
+    "api": "/docs/apis/codeengine/v2",
     "cli": "/docs/codeengine?topic=codeengine-cli",
     "terraform": "https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/code_engine_app"
   },

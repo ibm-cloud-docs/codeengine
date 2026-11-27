@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-11-27"
 
 keywords: sitemap, code engine, about, tutorial, project, app, job, configmaps, secret, event, log, monitor, cli, api, troubleshoot, support, source code, faq, memory, cpu, commands, arguments, release notes
 
@@ -2515,11 +2515,11 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 
 * [Next steps for buildpacks](/docs/codeengine?topic=codeengine-build-app-tutorial#nextsteps-buildapptut)
 
-[Serverless web application and API with Code Engine](https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-serverless-webapp){: external}
+[Serverless web application and API with Code Engine](/docs/solution-tutorials?topic=solution-tutorials-serverless-webapp)
 
-[Text analysis with Code Engine](https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-text-analysis-code-engine){: external}
+[Text analysis with Code Engine](/docs/solution-tutorials?topic=solution-tutorials-text-analysis-code-engine)
 
-[Serverless web app and eventing for data retrieval and analytics](https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-serverless-github-traffic-analytics){: external}
+[Serverless web app and eventing for data retrieval and analytics](/docs/solution-tutorials?topic=solution-tutorials-serverless-github-traffic-analytics)
 
 
 ## Subscription tutorials
@@ -4931,7 +4931,7 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 {: #sitemap_api_reference}
 
 
-[Code Engine API](https://cloud.ibm.com/apidocs/codeengine){: external}
+[Code Engine API](https://cloud.ibm.com/docs/apis/codeengine){: external}
 
 [API change log](/docs/codeengine?topic=codeengine-api-changelog#api-changelog)
 

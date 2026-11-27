@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-09-22"
+lastupdated: "2026-11-27"
 
 keywords: code engine, persistent data store, pds, object storage, mount bucket, s3fs, mount cos, apps, jobs
 
@@ -119,7 +119,7 @@ Before you can work with persistent data stores, ensure that the following prere
   ```
   {: pre}
 
-- You must have a bucket available in your {{site.data.keyword.cos_short}} instance. For more information, see [Create a new bucket](/docs/cloud-object-storage?topic=cloud-object-storage-ic-cos-cli#create-a-new-bucket).
+- You must have a bucket available in your {{site.data.keyword.cos_short}} instance. For more information, see [Create a new bucket](/docs/cloud-object-storage?topic=cloud-object-storage-ic-cos-cli#ic-create-bucket).
 - You must have a [{{site.data.keyword.codeengineshort}} project](/docs/codeengine?topic=codeengine-manage-project) and it must be selected as the current context.
 
 ## Step 1: Create an HMAC secret in {{site.data.keyword.codeengineshort}} by using the CLI

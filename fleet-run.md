@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-13"
+lastupdated: "2026-11-27"
 
 keywords: fleets, fleets in code engine, large volumes in code engine, deploy fleets in code engine, running fleets in code engine, deploying fleets in code engine, fleet, instance, task, large volume, add task, copy, duplicate, clone, copy create fleet in code engine
 
@@ -54,7 +54,7 @@ You can create a fleet with or without initial tasks, and add tasks at any time.
 {: #fleet-task-spec-ui}
 {: ui}
 
-To create a fleet without initial tasks, see [Creating a fleet without initial tasks by using the console](#fleet-without-task-console). To add tasks after creation, see [Adding tasks to a fleet by using the console](#fleet-add-task-console).
+To create a fleet without initial tasks, see [Creating a fleet without initial tasks by using the console](/docs/codeengine?topic=codeengine-fleet-run&interface=ui#fleet-without-task-console). To add tasks after creation, see [Adding tasks to a fleet by using the console](/docs/codeengine?topic=codeengine-fleet-run&interface=ui#fleet-add-task-console).
 
 You can specify tasks in one of the following ways:
 
@@ -77,7 +77,7 @@ You can specify tasks in one of the following ways:
 {: #fleet-task-spec-cli}
 {: cli}
 
-To create a fleet without initial tasks, see [Creating a fleet without initial tasks by using the CLI](#fleet-without-task-cli). To add tasks after creation, see [Adding tasks to an existing fleet by using the CLI](#fleet-add-task-cli). To create a fleet with initial tasks, see [Creating a fleet with initial tasks by using the CLI](#fleet-with-initial-task-cli).
+To create a fleet without initial tasks, see [Creating a fleet without initial tasks by using the CLI](/docs/codeengine?topic=codeengine-fleet-run&interface=cli#fleet-without-task-cli). To add tasks after creation, see [Adding tasks to an existing fleet by using the CLI](/docs/codeengine?topic=codeengine-fleet-run&interface=cli#fleet-add-task-cli). To create a fleet with initial tasks, see [Creating a fleet with initial tasks by using the CLI](/docs/codeengine?topic=codeengine-fleet-run&interface=cli#fleet-with-initial-task-cli).
 
 You can specify tasks in one of the following ways.
 
@@ -102,7 +102,7 @@ You can create a fleet without providing any tasks. If **Minimum container slots
 
 Use this approach when the fleet is a shared, long-lived resource that receives tasks from multiple sources or on a schedule.
 
-To create a fleet without initial tasks, follow the steps in [Running a fleet by using the console](#fleet-run-ui). In step 8, set **Specify initial tasks** to **No**.
+To create a fleet without initial tasks, follow the steps in [Running a fleet by using the console](/docs/codeengine?topic=codeengine-fleet-run&interface=ui#fleet-run-ui). In step 8, set **Specify initial tasks** to **No**.
 
 ## Copying a fleet to create a new fleet
 {: #fleet-copycreate-console}
