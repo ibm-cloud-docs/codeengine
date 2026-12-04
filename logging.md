@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-11-27"
 
 keywords: logging for code engine, logs for code engine, job logs for code engine, app logs for code engine, build logs for code engine, function logs for code engine, logs
 
@@ -227,7 +227,7 @@ The following are **minimal structured‑logging examples** for each language an
 The examples are published in the {{site.data.keyword.codeengineshort}} public sample repository at [https://github.com/IBM/CodeEngine/blob/main/logging/README.md](https://github.com/IBM/CodeEngine/blob/main/logging/README.md){: external}.
 {: note}
 
-**Node.js ([winston](https://www.npmjs.com/package/winston){: external})**
+**Node.js ([winston](https://github.com/winstonjs/winston){: external})**
 
 ```javascript
 import winston from "winston";
@@ -404,7 +404,7 @@ You can enrich structured logs with custom fields (for example, `requestId`, `us
 Keep custom fields concise and stable (for example, IDs, codes, or small enums) to maximize filterability and minimize cardinality in your logging instance.
 {: note}
 
-**Node.js ([winston](https://www.npmjs.com/package/winston){: external})**
+**Node.js ([winston](https://github.com/winstonjs/winston){: external})**
 
 ```javascript
 logger.debug("A structured log entry that contains an extra key", {
@@ -442,7 +442,7 @@ logger.atDebug().addKeyValue("extra_key", "extra_value")
 
 To capture **both** the error message and its **stack trace** in structured logs, emit a JSON record that includes your standard fields (`level`, `message`) plus a `stack` (or similar) field.
 
-**Node.js ([winston](https://www.npmjs.com/package/winston){: external})**
+**Node.js ([winston](https://github.com/winstonjs/winston){: external})**
 
 ```javascript
 // Error logging

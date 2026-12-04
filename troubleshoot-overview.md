@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-10-09"
+  years: 2026
+lastupdated: "2026-11-27"
 
 keywords: troubleshooting, issues, status, get help, code engine, getting help
 
@@ -40,4 +40,4 @@ Review some general help for troubleshooting issues with {{site.data.keyword.cod
 ## Getting help
 {: #help-functions}
 
-If you still cannot resolve your issue, see [Getting support](/docs/codeengine?topic=codeengine-get-support). For any general questions or feedback, post in Slack.
+If you still cannot resolve your issue, see [Getting support](/docs/codeengine?topic=codeengine-get-support).

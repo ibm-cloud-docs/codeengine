@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-07-08"
+lastupdated: "2026-11-27"
 
 keywords: api reference, api, Kubernetes configuration and code engine, CRD for code engine, CRD, custom resource definition, guid, kubernetes, authenticate, code engine api
 
@@ -39,7 +39,7 @@ Before you begin, [download and install the `jq` tool](https://jqlang.org/){: ex
     * For more information about {{site.data.keyword.codeengineshort}} projects, see [Managing projects](/docs/codeengine?topic=codeengine-manage-project).
 
 
-2. Check that you have a valid {{site.data.keyword.iamlong}} (IAM) access token. For more information about IAM API, see [Create an IAM access token for a user or service ID by using an API key](https://cloud.ibm.com/apidocs/iam-identity-token-api#gettoken-apikey){: external}.
+2. Check that you have a valid {{site.data.keyword.iamlong}} (IAM) access token. For more information about IAM API, see [Create an IAM access token for a user or service ID by using an API key](/docs/apis/iam-identity-token-api#gettoken-apikey){: external}.
 
     ```sh
     token=`curl -X POST "https://iam.cloud.ibm.com/identity/token" \
@@ -121,13 +121,13 @@ Example output
 
 Now that you have setup your environment and taken the first steps with a {{site.data.keyword.codeengineshort}} application with the API, are you ready to further explore the {{site.data.keyword.codeengineshort}} API?
 
-For more information and examples for {{site.data.keyword.codeengineshort}} SDKs in several languages, see the [{{site.data.keyword.codeengineshort}} API documentation](https://cloud.ibm.com/apidocs/codeengine/v2){: external}.
+For more information and examples for {{site.data.keyword.codeengineshort}} SDKs in several languages, see the [{{site.data.keyword.codeengineshort}} API documentation](/docs/apis/codeengine/v2){: external}.
 
 To start working with {{site.data.keyword.codeengineshort}} components with the API, see
 
-* [Create a project](https://cloud.ibm.com/apidocs/codeengine/v2#create-project){: external} 
-* [Create an application](https://cloud.ibm.com/apidocs/codeengine/v2#create-app){: external} 
-* [Create a job](https://cloud.ibm.com/apidocs/codeengine/v2#create-job){: external} or [Create a job run](https://cloud.ibm.com/apidocs/codeengine/v2#create-job-run){: external}
+* [Create a project](/docs/apis/codeengine/v2#create-project){: external} 
+* [Create an application](/docs/apis/codeengine/v2#create-app){: external} 
+* [Create a job](/docs/apis/codeengine/v2#create-job){: external} or [Create a job run](/docs/apis/codeengine/v2#create-job-run){: external}
 
 
 

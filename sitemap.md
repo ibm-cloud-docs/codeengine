@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-27"
 
 keywords: sitemap, code engine, about, tutorial, project, app, job, configmaps, secret, event, log, monitor, cli, api, troubleshoot, support, source code, faq, memory, cpu, commands, arguments, release notes
 
@@ -169,6 +169,12 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 
 
 [Release notes](/docs/codeengine?topic=codeengine-codeengine-relnotes#codeengine-relnotes)
+
+* [November 2026](/docs/codeengine?topic=codeengine-codeengine-relnotes#codeengine-november26)
+
+    * [09 November 2026](/docs/codeengine?topic=codeengine-codeengine-relnotes#codeengine-nov0926)
+
+        * Added support for functions runtime Python 3.15
 
 * [October 2026](/docs/codeengine?topic=codeengine-codeengine-relnotes#codeengine-october26)
 
@@ -2509,11 +2515,11 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 
 * [Next steps for buildpacks](/docs/codeengine?topic=codeengine-build-app-tutorial#nextsteps-buildapptut)
 
-[Serverless web application and API with Code Engine](https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-serverless-webapp){: external}
+[Serverless web application and API with Code Engine](/docs/solution-tutorials?topic=solution-tutorials-serverless-webapp)
 
-[Text analysis with Code Engine](https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-text-analysis-code-engine){: external}
+[Text analysis with Code Engine](/docs/solution-tutorials?topic=solution-tutorials-text-analysis-code-engine)
 
-[Serverless web app and eventing for data retrieval and analytics](https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-serverless-github-traffic-analytics){: external}
+[Serverless web app and eventing for data retrieval and analytics](/docs/solution-tutorials?topic=solution-tutorials-serverless-github-traffic-analytics)
 
 
 ## Subscription tutorials
@@ -3350,6 +3356,8 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 [Worker Image Changelog v1.0](/docs/codeengine?topic=codeengine-fleets-worker-changelog-v1_0#fleets-worker-changelog-v1_0)
 
 * [Version v1.0](/docs/codeengine?topic=codeengine-fleets-worker-changelog-v1_0#fleets-worker-changelog-contents-v1_0)
+
+    * [Worker image `v1.0.397`, released 09 November 2026](/docs/codeengine?topic=codeengine-fleets-worker-changelog-v1_0#fleets-worker-boms-v1_0_397)
 
     * [Worker image `v1.0.393`, released 03 November 2026](/docs/codeengine?topic=codeengine-fleets-worker-changelog-v1_0#fleets-worker-boms-v1_0_393)
 
@@ -4322,6 +4330,8 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 
 * [Accessing your {{site.data.keyword.mon_full_notm}} metrics](/docs/codeengine?topic=codeengine-monitor#access-monitor)
 
+* [Metrics available for {{site.data.keyword.codeengineshort}}](/docs/codeengine?topic=codeengine-monitor#metrics-by-plan)
+
     * [`ibm_codeengine_application_actual_instances`](/docs/codeengine?topic=codeengine-monitor#ibm_codeengine_application_actual_instances)
 
     * [`ibm_codeengine_application_requested_instances`](/docs/codeengine?topic=codeengine-monitor#ibm_codeengine_application_requested_instances)
@@ -4921,7 +4931,7 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 {: #sitemap_api_reference}
 
 
-[Code Engine API](https://cloud.ibm.com/apidocs/codeengine){: external}
+[Code Engine API](https://cloud.ibm.com/docs/apis/codeengine){: external}
 
 [API change log](/docs/codeengine?topic=codeengine-api-changelog#api-changelog)
 

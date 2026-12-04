@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-27"
 
 keywords: release notes for code engine, updates in code engine, what's new in code engine, document changes in code engine, updates, release notes
 
@@ -19,6 +19,16 @@ content-type: release-note
 
 Use the release notes to learn about the latest changes to {{site.data.keyword.codeenginefull}} that are grouped by month.
 {: shortdesc}
+
+## November 2026
+{: #codeengine-november26}
+
+### 09 November 2026
+{: #codeengine-nov0926}
+{: release-note}
+
+Added support for functions runtime Python 3.15
+:   See [Function runtimes](/docs/codeengine?topic=codeengine-fun-runtime).
 
 ## October 2026
 {: #codeengine-october26}
@@ -345,11 +355,11 @@ CLI version 1.54.6 released
 {: release-note}
 
 Added a new `run_volume_mounts` type of `persistent_data_stores` for apps, jobs, and jobruns.
-:   - See [Create an app API](https://cloud.ibm.com/apidocs/codeengine/v2#create-app){: external}.
-:   - See [Update an app API](https://cloud.ibm.com/apidocs/codeengine/v2#update-app){: external}.
-:   - See [Create a job API](https://cloud.ibm.com/apidocs/codeengine/v2#create-job){: external}.
-:   - See [Update a job API](https://cloud.ibm.com/apidocs/codeengine/v2#update-job){: external}.
-:   - See [Create a job run API](https://cloud.ibm.com/apidocs/codeengine/v2#create-job-run){: external}.
+:   - See [Create an app API](/docs/apis/codeengine/v2#create-app){: external}.
+:   - See [Update an app API](/docs/apis/codeengine/v2#update-app){: external}.
+:   - See [Create a job API](/docs/apis/codeengine/v2#create-job){: external}.
+:   - See [Update a job API](/docs/apis/codeengine/v2#update-job){: external}.
+:   - See [Create a job run API](/docs/apis/codeengine/v2#create-job-run){: external}.
 
 ### 05 September 2025
 {: #codeengine-september0525}
@@ -3512,7 +3522,7 @@ CLI version 0.4.2577 released
 :   See [CLI version history](/docs/codeengine?topic=codeengine-cli_versions).
 
 SDK documentation published
-:   See [SDK documentation](https://cloud.ibm.com/apidocs/codeengine){: external}.
+:   See [SDK documentation](/docs/apis/codeengine){: external}.
 
 ## October 2020
 {: #codeengine-oct20}
@@ -3623,7 +3633,7 @@ Review the release notes for 24 September 2020.
 {: shortdesc}
 
 New tutorial
-:   Added [{{site.data.keyword.codeengineshort}} Tutorial](/docs/solution-tutorials?topic=solution-tutorials-text-analysis-code-engine){: external}.
+:   Added [{{site.data.keyword.codeengineshort}} Tutorial](/docs/solution-tutorials?topic=solution-tutorials-text-analysis-code-engine).
 
 ### 21 September 2020
 {: #codeengine-sep2120}

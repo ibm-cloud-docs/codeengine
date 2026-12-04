@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2022
-lastupdated: "2022-11-21"
+  years: 2022, 2026
+lastupdated: "2026-11-27"
 
 keywords: security, zero trust, runtime security, workload security, situational awareness, serverless security, Guard, code engine application security, code engine security
 
@@ -183,8 +183,6 @@ Guard can also be configured to operate in other modes of operation, such as:
 - Move from auto learning to manual micro-rules management after the initial learning period
 - Block requests/responses when they do not conform to the micro-rules 
 
-For more information or for troubleshooting help, see the [#code-engine channel](https://ibm-cloud-success.slack.com){: external}.
-
 ## Clean up the tutorial applications
 {: #guard-cleanup}
 {: step}
@@ -197,4 +195,3 @@ ibmcloud ce application delete -n ${SERVICE_NAME}-guard
 ibmcloud ce application delete -n guard-learner
 ```
 {: pre}
-
