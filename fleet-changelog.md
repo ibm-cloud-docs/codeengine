@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-27"
+lastupdated: "2026-12-04"
 
 
 keywords: change log, version history, vsi image, serverless fleets
@@ -29,6 +29,20 @@ For more information about Nvidia CUDA drivers including lifecycle and compatibi
 ## Version v1.0
 {: #fleets-worker-changelog-contents-v1_0}
 
+
+
+### Worker image `v1.0.400`, released 30 November 2026
+{: #fleets-worker-boms-v1_0_400}
+
+The following table shows the components included in the {{site.data.keyword.codeengineshort}} fleet worker image v1.0.400.
+{: shortdesc}
+
+| Component | Version | Description |
+| ---- | ---- | ---- |
+| UBUNTU_24_04 | Kernel: 6.8.0-1070 <br/> podman: 4.9.3 <br/> s3fs: 1.93 | Resolves the following CVEs: <br/> [CVE-2025-11961](https://nvd.nist.gov/vuln/detail/cve-2025-11961){: external}, [CVE-2025-1352](https://nvd.nist.gov/vuln/detail/cve-2025-1352){: external}, [CVE-2025-1376](https://nvd.nist.gov/vuln/detail/cve-2025-1376){: external}, [CVE-2026-102265](https://nvd.nist.gov/vuln/detail/cve-2026-102265){: external}, [CVE-2026-102269](https://nvd.nist.gov/vuln/detail/cve-2026-102269){: external}, [CVE-2026-102633](https://nvd.nist.gov/vuln/detail/cve-2026-102633){: external}, [CVE-2026-103111](https://nvd.nist.gov/vuln/detail/cve-2026-103111){: external}, [CVE-2026-106454](https://nvd.nist.gov/vuln/detail/cve-2026-106454){: external}, [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}, [CVE-2026-107708](https://nvd.nist.gov/vuln/detail/cve-2026-107708){: external}, [CVE-2026-107778](https://nvd.nist.gov/vuln/detail/cve-2026-107778){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, [CVE-2026-109518](https://nvd.nist.gov/vuln/detail/cve-2026-109518){: external}, [CVE-2026-110602](https://nvd.nist.gov/vuln/detail/cve-2026-110602){: external}, [CVE-2026-112314](https://nvd.nist.gov/vuln/detail/cve-2026-112314){: external}, [CVE-2026-112315](https://nvd.nist.gov/vuln/detail/cve-2026-112315){: external}, [CVE-2026-112316](https://nvd.nist.gov/vuln/detail/cve-2026-112316){: external}, [CVE-2026-112317](https://nvd.nist.gov/vuln/detail/cve-2026-112317){: external}, [CVE-2026-112318](https://nvd.nist.gov/vuln/detail/cve-2026-112318){: external}, [CVE-2026-112319](https://nvd.nist.gov/vuln/detail/cve-2026-112319){: external}, [CVE-2026-112320](https://nvd.nist.gov/vuln/detail/cve-2026-112320){: external}, [CVE-2026-112321](https://nvd.nist.gov/vuln/detail/cve-2026-112321){: external}, [CVE-2026-112322](https://nvd.nist.gov/vuln/detail/cve-2026-112322){: external}, [CVE-2026-112323](https://nvd.nist.gov/vuln/detail/cve-2026-112323){: external}, [CVE-2026-113351](https://nvd.nist.gov/vuln/detail/cve-2026-113351){: external}, [CVE-2026-115506](https://nvd.nist.gov/vuln/detail/cve-2026-115506){: external}, [CVE-2026-117610](https://nvd.nist.gov/vuln/detail/cve-2026-117610){: external}, [CVE-2026-118370](https://nvd.nist.gov/vuln/detail/cve-2026-118370){: external}, [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/cve-2026-118380){: external}, [CVE-2026-118669](https://nvd.nist.gov/vuln/detail/cve-2026-118669){: external}, [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/cve-2026-119079){: external}, [CVE-2026-119194](https://nvd.nist.gov/vuln/detail/cve-2026-119194){: external}, [CVE-2026-119196](https://nvd.nist.gov/vuln/detail/cve-2026-119196){: external}, [CVE-2026-119197](https://nvd.nist.gov/vuln/detail/cve-2026-119197){: external}, [CVE-2026-124317](https://nvd.nist.gov/vuln/detail/cve-2026-124317){: external}, [CVE-2026-125704](https://nvd.nist.gov/vuln/detail/cve-2026-125704){: external}, [CVE-2026-128241](https://nvd.nist.gov/vuln/detail/cve-2026-128241){: external}, [CVE-2026-134703](https://nvd.nist.gov/vuln/detail/cve-2026-134703){: external}, [CVE-2026-18238](https://nvd.nist.gov/vuln/detail/cve-2026-18238){: external}, [CVE-2026-18313](https://nvd.nist.gov/vuln/detail/cve-2026-18313){: external}, [CVE-2026-19630](https://nvd.nist.gov/vuln/detail/cve-2026-19630){: external}, [CVE-2026-31911](https://nvd.nist.gov/vuln/detail/cve-2026-31911){: external}, [CVE-2026-31912](https://nvd.nist.gov/vuln/detail/cve-2026-31912){: external}, [CVE-2026-49264](https://nvd.nist.gov/vuln/detail/cve-2026-49264){: external}, [CVE-2026-49265](https://nvd.nist.gov/vuln/detail/cve-2026-49265){: external}, [CVE-2026-6244](https://nvd.nist.gov/vuln/detail/cve-2026-6244){: external}, [CVE-2026-6554](https://nvd.nist.gov/vuln/detail/cve-2026-6554){: external}, [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/cve-2026-71199){: external}, [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/cve-2026-71200){: external}, [CVE-2026-77214](https://nvd.nist.gov/vuln/detail/cve-2026-77214){: external}, [CVE-2026-79655](https://nvd.nist.gov/vuln/detail/cve-2026-79655){: external}, [CVE-2026-82560](https://nvd.nist.gov/vuln/detail/cve-2026-82560){: external}, [CVE-2026-86145](https://nvd.nist.gov/vuln/detail/cve-2026-86145){: external}, [CVE-2026-89156](https://nvd.nist.gov/vuln/detail/cve-2026-89156){: external}, [CVE-2026-89157](https://nvd.nist.gov/vuln/detail/cve-2026-89157){: external}, [CVE-2026-89158](https://nvd.nist.gov/vuln/detail/cve-2026-89158){: external}, [CVE-2026-89160](https://nvd.nist.gov/vuln/detail/cve-2026-89160){: external}, [CVE-2026-89161](https://nvd.nist.gov/vuln/detail/cve-2026-89161){: external}, [CVE-2026-93990](https://nvd.nist.gov/vuln/detail/cve-2026-93990){: external}, [CVE-2026-94300](https://nvd.nist.gov/vuln/detail/cve-2026-94300){: external}, [CVE-2026-96888](https://nvd.nist.gov/vuln/detail/cve-2026-96888){: external}, [CVE-2026-97313](https://nvd.nist.gov/vuln/detail/cve-2026-97313){: external} |
+| Nvidia CUDA | Driver: 580.196.11 <br/> Toolkit: 12.6.3 <br/> NVIDIA Fabric Manager: 580.196.11 | |
+{: caption="Worker image v1.0.400" caption-side="bottom"}
+{: #fleets-worker-boms-v1_0_400-component-table}
 
 
 ### Worker image `v1.0.397`, released 09 November 2026
