@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2025
-lastupdated: "2025-06-27"
+  years: 2023, 2026
+lastupdated: "2026-12-08"
 
 keywords: code engine, function, create function, code engine function, create code engine function
 
@@ -310,6 +310,7 @@ Now that you are familiar with key concepts of working with {{site.data.keyword.
 * [Creating function workloads with inline code](/docs/codeengine?topic=codeengine-fun-create-inlinecode).
 * [Creating function workloads with repository source code](/docs/codeengine?topic=codeengine-fun-create-repo).
 * [Creating function workloads from local source code](/docs/codeengine?topic=codeengine-fun-create-local).
+* [Copying a function to create a new function](/docs/codeengine?topic=codeengine-fun-copycreate).
 
 For more information about working with functions, see the following topics.
 

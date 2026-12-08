@@ -36,7 +36,6 @@ toc:
           topics:
           - app-tutorial.md
           - batch-tutorial.md
-          - heroku-migrate.md
           - deploy-multiple-regions.md
           - tutorial-cloudant-local.md
           - build-tutorial-buildpacks.md
@@ -108,6 +107,7 @@ toc:
           - fun-create-repo.md
           - fun-create-local.md
           - fun-create-existing.md
+          - fun-copycreate.md
           - fun-domainmapping.md
           - fun-runtime.md
           - fun-test-local.md
