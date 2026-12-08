@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-08"
 
 
 keywords: change log, version history, vsi image, serverless fleets

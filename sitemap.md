@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-08"
 
 keywords: sitemap, code engine, about, tutorial, project, app, job, configmaps, secret, event, log, monitor, cli, api, troubleshoot, support, source code, faq, memory, cpu, commands, arguments, release notes
 
@@ -2457,22 +2457,6 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
 
 * [Next steps](/docs/codeengine?topic=codeengine-run-job-tutorial#nextsteps-deployjobtut)
 
-[Getting started with your migration from Heroku to {{site.data.keyword.codeengineshort}}](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-migrate)
-
-* [Objectives](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-objectives)
-
-* [Prerequisites](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-prereqs)
-
-* [Comparing Heroku and {{site.data.keyword.codeengineshort}} terminology](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-migrate-terms)
-
-* [Log in to {{site.data.keyword.cloud_notm}}](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-log-cloud)
-
-* [Creating a project](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-create-project)
-
-* [Deploying your application](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-build2-application)
-
-* [Clean up](/docs/codeengine?topic=codeengine-heroku-migrate#heroku-clean-up)
-
 [Configuring a highly available application](/docs/codeengine?topic=codeengine-deploy-multiple-regions#deploy-multiple-regions)
 
 * [Prerequisites](/docs/codeengine?topic=codeengine-deploy-multiple-regions#deploy-setup-cis-prereq)
@@ -3189,6 +3173,14 @@ Find what you are looking for in the compilation of {{site.data.keyword.codeengi
     * [Deploying a function from a private registry with the CLI](/docs/codeengine?topic=codeengine-fun-create-existing#fun-cr-cli-private)
 
 * [Next steps](/docs/codeengine?topic=codeengine-fun-create-existing#nextsteps-funrunexisting)
+
+[Copying a {{site.data.keyword.codeengineshort}} function to create a new function](/docs/codeengine?topic=codeengine-fun-copycreate#fun-copycreate)
+
+* [What is copied when you use copy create?](/docs/codeengine?topic=codeengine-fun-copycreate#fun-copycreate-what-is-copied)
+
+* [Copying a function from the console](/docs/codeengine?topic=codeengine-fun-copycreate#fun-copycreate-console)
+
+* [Updating a copied function](/docs/codeengine?topic=codeengine-fun-copycreate#fun-copycreate-update)
 
 [Configuring custom domain mappings for your function](/docs/codeengine?topic=codeengine-fun-domainmapping#fun-domainmapping)
 

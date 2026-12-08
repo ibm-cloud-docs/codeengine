@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-27"
+lastupdated: "2026-12-08"
 
 keywords: release notes for code engine, updates in code engine, what's new in code engine, document changes in code engine, updates, release notes
 
@@ -1716,7 +1716,7 @@ Added GitHub tutorial for sending events
 :   See [Sending GitHub events to an application](/docs/codeengine?topic=codeengine-github-event-webhooks).
 
 Added migration tutorial for Heroku apps
-:   See [Migrating Heroku apps to {{site.data.keyword.codeengineshort}}](/docs/codeengine?topic=codeengine-heroku-migrate).
+:   Added a tutorial providing guidance for migrating workloads from Heroku to {{site.data.keyword.codeengineshort}}. *(Note: This tutorial was later retired).*
 
 Added information about supported TLS versions and ciphers
 :   See [Supported TLS versions and cipher suites](/docs/codeengine?topic=codeengine-secure#secure-tls).
